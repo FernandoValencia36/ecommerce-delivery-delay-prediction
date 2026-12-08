@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Ignorar datasets crudos y bases de datos locales
+data/raw/
+*.db
+*.duckdb

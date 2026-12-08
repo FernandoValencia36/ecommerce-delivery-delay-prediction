@@ -1,0 +1,11 @@
+pandas
+numpy
+duckdb
+scikit-learn
+lightgbm
+shap
+matplotlib
+seaborn
+jupyter
+ipykernel
+streamlit
