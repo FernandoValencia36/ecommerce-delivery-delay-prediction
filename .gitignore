@@ -226,3 +226,5 @@ __marimo__/
 data/raw/
 *.db
 *.duckdb
+
+data/processed/
